@@ -94,9 +94,7 @@ export const Span = (props: SpanNodeProps) => {
           >
             {props.childCount || 0}
           </strong>
-          {hasErrorEvent && (
-            <Icon name="exclamation-circle" style={{ color: 'red' }} className="mr-1" size="sm" />
-          )}
+          {hasErrorEvent && <Icon name="exclamation-circle" style={{ color: 'red' }} className="mr-1" size="sm" />}
           {props.warning !== null && (
             <IconButton name="exclamation-circle" variant="destructive" tooltip={props.warning} size="sm" />
           )}
